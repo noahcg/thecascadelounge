@@ -37,7 +37,7 @@
     "@vercel/analytics": "2.0.1",
     "highlight.js": "11.12.0",
     "marked": "15.0.12",
-    "mdn-data": "2.38.0",
+    "mdn-data": "2.39.0",
     "parse5": "8.1.1",
     "sanitize-html": "2.19.0",
     "sharp": "0.35.5"
